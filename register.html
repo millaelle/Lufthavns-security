@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <img src="img/logo.webp" alt="Logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Test dig selv</a></li>
+        <li><a class="menuItem" href="register.html">Din rejse</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+      <button id="darkModeToggle">🌙 Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>DIN REJSE</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <div>
+          <h2>Hvordan rejser du?</h2>
+          <p>Vælg hvad der passer dig</p>
+        </div>
+
+
+        <fieldset class="group">
+          <legend>I hvilken sammenhæng rejser du oftest?</legend>
+          <label>
+            <input type="radio" value="arbejde" name="hvorfor" id="arbejde" />
+            Arbejde
+          </label>
+
+          <label>
+            <input type="radio" value="ferie" name="hvorfor" id="ferie" />
+            Ferie
+          </label>
+
+          <label>
+            <input type="radio" value="relation" name="hvorfor" id="relation" />
+            Relation (partner, familie)
+          </label>
+
+          <label>
+            <input type="radio" value="andet" name="hvorfor" id="andet" />
+            Andet
+          </label>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Hvilken bagage rejser du oftest med?</legend>
+
+          <label for="carry">
+            <input type="radio" value="carry" name="hvilken" id="carry" />
+            Hånd-bagage
+          </label>
+
+          <label for="check">
+            <input type="radio" value="check" name="hvilken" id="check" />
+            Indchecket bagage
+          </label>
+
+          <label for="odd">
+            <input type="radio" value="odd" name="hvilken" id="odd" />
+            Odd-size bagage
+          </label>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Er der genstande du ofte er i tvivl om hvor skal hen?</legend>
+
+          <label for="ja">
+            <input type="radio" value="ja" name="tvivl" id="ja" />
+            Ja
+          </label>
+
+          <label for="nej">
+            <input type="radio" value="nej" name="tvivl" id="nej" />
+            Nej
+          </label>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Hvad er du ofte i tvivl om hvor skal hen?</legend>
+          <label for="liquid">
+            <input type="checkbox" value="liquid" name="hvad" id="liquid">
+            Væsker
+          </label>
+
+          <label for="mad">
+            <input type="checkbox" value="mad" name="hvad" id="mad">
+            Mad
+          </label>
+
+          <label for="weapon">
+            <input type="checkbox" value="weapon" name="hvad" id="weapon">
+            Våben
+          </label>
+
+          <label for="dyr">
+            <input type="checkbox" value="dyr" name="hvad" id="dyr">
+            Dyr
+          </label>
+
+          <label for="smykker">
+            <input type="checkbox" value="smykker" name="hvad" id="smykker">
+            Smykker
+          </label>
+
+          <label for="sko">
+            <input type="checkbox" value="sko" name="hvad" id="sko">
+            Sko
+          </label>
+
+          <label for="elektronik">
+            <input type="checkbox" value="elektronik" name="hvad" id="elektronik">
+            Elektronik
+          </label>
+
+        </fieldset>
+
+      </article>
+      <form id="webform"></form>
+    </section>
+  </main>
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/burger.js"></script>
+  <script src="js/darkmode.js"></script>
+
+
+</body>
+
+</html>
